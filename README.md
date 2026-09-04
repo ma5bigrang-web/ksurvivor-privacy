@@ -1,8 +1,8 @@
-# Privacy Policy for K-Monster Survivor
+# Privacy Policy for Spirit Ward (도술사: 결계의 밤)
 
-Last updated: July 2026
+Last updated: September 2026
 
-Zita ("we", "us", or "our") operates the mobile game K-Monster Survivor (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of information when you use our App.
+Zita ("we", "us", or "our") operates the mobile game Spirit Ward, also published as 도술사: 결계의 밤 in Korean (package name: com.Kmostersuvivor) (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of information when you use our App.
 
 ## Information We Collect
 
